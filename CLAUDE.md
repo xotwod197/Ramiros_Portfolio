@@ -101,12 +101,13 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
   card kickers and group labels.
 - **Naming in public:** the task tracker is **"My Task App"** / "Task App" (never "Flux"); the
   notes app is **"MyNotes"** / "my notes app" (never "WCM Notes"); the help-desk tool is
-  **"ProTight (ProSuite)"** (not ConnectWise ProSuite).
+  **"ProTight (ProSuite)"** (not ConnectWise ProSuite); the documentation library app is
+  **"Docs Library"** / "my docs library" (never "WCM Docs" — image files are `docs-library-*`).
 - **Certs:** A+ shown as earned **2026**, no month. Network+ and CCNA shown as in progress.
 - **About:** stat card is **200+ computers / 100+ users**. Do **not** feature the 100+
   Windows 10→11 upgrades there.
-- **Projects page = exactly these 10 cards** (don't add others unless Ramiro names them):
-  WCM Toolbox · WCM IP Scanner · Silent Deployments (SOLIDWORKS, Windows 11, WorldShip,
+- **Projects page = exactly these 11 cards** (don't add others unless Ramiro names them):
+  WCM Toolbox · Docs Library · WCM IP Scanner · Silent Deployments (SOLIDWORKS, Windows 11, WorldShip,
   Printers) · Lab Instrument Automation & Support · Employee Onboarding Document Suite ·
   Shift Dashboard · My Task App · MyNotes · Pocket (phone-first money tracker) ·
   Home Lab.
@@ -131,10 +132,42 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
   scale 0.83, margins 0.45in top/bottom and 0.55in sides, pages 1–2).
 - When tailoring for a job, build a preview copy outside the repo first; only change the live
   site once Ramiro approves.
-- Home page shows only a short featured teaser (WCM Toolbox & IP Scanner, My Task App, MyNotes);
+- Home page shows only a short featured teaser (WCM Toolbox & IP Scanner, Docs Library, My Task App,
+  MyNotes);
   the full list lives on `projects.html`.
 
 ## Changelog (newest first)
+
+### 2026-12-17 (work PC via Claude)
+- **New card: Docs Library** (At WCMagnetics, second after WCM Toolbox) — Ramiro's local IT
+  documentation library (PowerShell HttpListener on localhost, PS 5.1 + 7, no admin, installable
+  Chrome/Edge app with VBS launcher + startup shortcut; live docs folder with categories and one card
+  per HTML/PDF/Word set; full-text search with snippets, pins, recents, built-in viewer; Apple-style
+  UI with real springs) plus the 57-doc conversion into one Apple-style HTML + PDF + Word format.
+  Public name "Docs Library" (rule added under Naming in public). Gallery: `docs-library-home`,
+  `-category`, `-search`, `-viewer` (.webp, 1600×1000). Filter counts now 11 / 7 / 4; card rule
+  updated to 11 cards.
+- **WCM Toolbox card → v1.9:** 42 tools in eleven groups; text adds Session History, the detached
+  Repair Windows, and the v1.9 customisation (favorites, drag-to-reorder with springs, Ctrl+K quick
+  open, recent-computers menu, role-coloured buttons, category-coloured tiles, done alerts,
+  settings file). Gallery replaced by four shots: `wcm-toolbox-home.webp` (1920×1200, replaced in
+  place), new `wcm-toolbox-repair`, `-history`, `-settings`. Deleted the nine v1.8 shots
+  (`-confirm`, `-hardware`, `-m365`, `-printer-status`, `-printers`, `-python`, `-transfer`,
+  `-transfer-test`, `-updates`).
+- **Shift Dashboard card → current file:** text adds add/remove breaks and the one-tap break/lunch
+  switch, the new calendar day states (holiday off / holiday being worked / out of office, click
+  any date or weekday to toggle), hideable payday/holiday countdowns, and the week card leaving
+  days off out. Gallery replaced by four: `shift-dash-today`, `-calendar`, `-schedule` (replaced in
+  place) and `-standby`; deleted `-weather`, `-clock`, `-alert`, `-before`, `-done`.
+- Home teaser: added a Docs Library line; "ten projects" → "eleven", "10 projects" → "11".
+- All shots rendered headless from the real `ui.html` / `shift-dashboard.html` with stand-in APIs
+  and made-up data only: demo PCs (`LAB-12`, `ITDESK-01`, `SHIP-03` …), `DOMAIN\helpdesk`, 10.0.x
+  IPs, invented doc titles and a sample doc; the WCM Docs footer email was removed before
+  rendering, the Toolbox print-server name, customer/part identifiers and ProgramData path were
+  replaced. Frozen clocks (Docs 2026-12-17, Shift Dashboard Mon 2026-12-21, Christmas week, mocked
+  Stockton forecast). Web fonts were offline, so Inter stands in for SF Pro / Segoe UI / Plus
+  Jakarta Sans. Every gallery `src` carries `?v=20261217` because several filenames were reused.
+- No CSS change (no `?v=` bump on stylesheets); résumé section and PDF untouched.
 
 ### 2026-11-06, later (work PC via Claude)
 - **WCM Toolbox card → ten-view gallery** for the v1.8 Toolbox (41 tools in eleven groups):
