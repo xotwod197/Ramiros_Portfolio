@@ -239,7 +239,7 @@
           <div class="skill">
             <div class="skill-name">Excel, VBA &amp; Python</div>
             <div class="meter" data-level="3" role="img" aria-label="Level 3 of 5"><i></i><i></i><i></i><i></i><i></i></div>
-            <div class="skill-desc">VBA instrument-control templates, ODBC connection repair, tracking sheets; Python for PDF generation &amp; legacy script support</div>
+            <div class="skill-desc">VBA instrument-control templates, ODBC connection repair, tracking sheets; Python for PDF generation &amp; lab data-compile scripts</div>
           </div>
           <div class="skill">
             <div class="skill-name">HTML / CSS / JS</div>
@@ -351,7 +351,7 @@
                 <li>Wrote the <strong>PowerShell tooling used daily</strong> for remote administration: an Invoke-Command based remoting tool, a remote USB device scanner with a WPF grid, a lightweight Windows repair script, Chrome bookmark migration between machines, autologon management for shared production accounts, and SYSTEM scheduled-task installers with matching verification scripts</li>
                 <li>Turned those scripts into the <strong>WCM Toolbox</strong> — a PowerShell 7 script that serves a local web UI with one tile per tool (remote session, WinRM, autologon, profile removal, hardware health, drive cleanup, forced uninstall and restart) — and built the <strong>WCM IP Scanner</strong>, a browser UI that sweeps the site's subnets and keeps a MAC/hostname inventory of every device seen</li>
                 <li>Built a <strong>shift dashboard</strong> for the IT desk: live shift and work-week progress, five-minute break alerts, a payday and holiday calendar, a 7-day forecast and a full-screen StandBy clock</li>
-                <li>Revived a legacy Python 2.7 test-data compilation script on an air-gapped machine with an offline pip install from staged wheels</li>
+                <li>Moved the lab's eight <strong>data-compile scripts</strong> from end-of-life Python 2.7 to Python 3 with no add-on packages, checked every output cell against real test data with a PowerShell test harness, and removed Python 2 from the lab fleet through PDQ Deploy in one day</li>
               </ul>
             </div>
 
@@ -590,6 +590,7 @@
         <div class="r-section">
           <h3>Selected projects</h3>
           <ul class="r-ul">
+            <li><strong>Python 3 Migration</strong> — Moved eight lab data-compile scripts from Python 2.7 to Python 3 with no add-on packages, validated them cell by cell against real test data, and removed Python 2 from the lab fleet through PDQ Deploy in one day.</li>
             <li><strong>Task App</strong> — Self-hosted task tracker with a PowerShell HTTP backend and JSON persistence; Kanban, list, and calendar views; Pomodoro and recurring tasks; runs as a Chrome progressive web app.</li>
             <li><strong>MyNotes</strong> — OneNote-style Markdown notes synced across devices: Node/Express and Postgres on Render, offline cache in IndexedDB, page history, paragraph tags, and PowerShell syntax highlighting.</li>
             <li><strong>Pocket</strong> — Phone-first money tracker on Firebase (Firestore, Hosting, Google sign-in) with safe-to-spend forecasting, a daily-balance calendar, and GitHub Actions deploys.</li>

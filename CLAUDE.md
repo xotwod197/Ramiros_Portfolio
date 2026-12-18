@@ -139,6 +139,18 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
 
 ## Changelog (newest first)
 
+### 2026-12-17, evening (work PC via Claude)
+- **Python 2 line replaced, Python 3 migration added to the résumé** (Ramiro asked). Home Experience
+  (tooling): the "Revived a legacy Python 2.7 … offline pip install" bullet is now the Python 3
+  migration (8 data-compile scripts, no add-on packages, cell-by-cell check, Python 2 removed via
+  PDQ Deploy in one day). Excel/VBA & Python skill line: "legacy script support" → "lab data-compile
+  scripts".
+- Résumé: new first bullet under Selected projects, "Python 3 Migration — …", in `index.html#resume`
+  and in `ramiro-herrera-resume.pdf`. The PDF was **not** regenerated: the bullet was inserted into
+  Ramiro's own exported PDF (page 2, same Carlito 10 pt / teal bullet, everything below moved down
+  27.9 pt; page 1 untouched; still 2 pages; text extracts once and in order). His Word résumé does
+  not have this bullet yet — see Open items.
+
 ### 2026-12-17, later (work PC via Claude)
 - **New card: Python 3 Migration — Lab Data Compile Scripts** (At WCMagnetics, after Docs Library):
   8 network-analyzer compile scripts moved from Python 2.7 to Python 3 with no add-on packages
@@ -392,6 +404,10 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
 - Initial v1 site (cream background, blue accent, DM Serif/DM Sans/DM Mono).
 
 ## Open items
+
+- **Ramiro's Word résumé needs the new "Python 3 Migration" Selected-projects bullet** (added to the
+  PDF and site on 2026-12-17). Add it to the Word file before the next export, or the next PDF will
+  drop it. Exact text is the first bullet under Selected projects in `index.html#resume`.
 
 - **Résumé MyNotes line still says "Node/Express and Postgres on Render"** (`index.html#resume`
   and the PDF). The database moved to Neon on 2026-11-06, so it should read "Node/Express on
