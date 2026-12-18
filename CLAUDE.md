@@ -118,6 +118,8 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
   tracker, the OneDrive folder rollback, and the cubicle status board (removed 2026-10-30 — the
   Shift Dashboard card stands alone; the "digital signage" job duty that mentions supporting
   floor status boards is a different thing and stays).
+- **Galleries show the whole app:** refreshing screenshots replaces views in place; never cut a
+  gallery down to only the latest changes (2026-12-18).
 - **Links:** no per-project source links on cards; GitHub is one general profile link.
   Screenshots only.
 - **Screenshots must be sanitised:** pixelate/censor default passwords, Sage logins, VPN guide
@@ -138,6 +140,25 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
   the full list lives on `projects.html`.
 
 ## Changelog (newest first)
+
+### 2026-12-18 (work PC via Claude)
+- **Older gallery views restored, re-rendered from the current apps** (Ramiro: the 2026-12-17
+  update dropped them; he wants every part of each app shown, not just the new features). Galleries
+  now keep the new shots *and* the feature views:
+  - WCM Toolbox (13): home, quick open (new `wcm-toolbox-quickopen`), Repair Windows, Transfer User
+    Files + test run, App Updates (winget), Add Printers, printers on the PC with duplicates, M365
+    language-pack removal with timers, Hardware Health, Session History, confirm sheet, Settings.
+  - Shift Dashboard (9): today, break alert with rainbow clock, before shift, Shift complete,
+    7-day weather, calendar, schedule settings, clock settings, StandBy.
+  - Same filenames as the views deleted on 2026-12-17 (`wcm-toolbox-transfer`, `-transfer-test`,
+    `-updates`, `-printers`, `-printer-status`, `-m365`, `-hardware`, `-confirm`; `shift-dash-weather`,
+    `-clock`, `-alert`, `-before`, `-done`), rendered from the v1.9 `ui.html` / current
+    `shift-dashboard.html` with the same demo data (LAB-07/12, jdoe/asmith, `DOMAIN\helpdesk`,
+    `PRINTSRV01.corp.local`, `\\FILESRV`, 10.0.x IPs; Christmas week for the Shift Dashboard).
+    Re-added files carry `?v=20261218`. The old Python 2.7 Env view was **not** brought back (Python 2
+    is gone from the lab since the Python 3 migration).
+- **Rule:** when a card's screenshots are refreshed, replace views in place and keep showing every
+  feature — don't shrink a gallery to only the newest changes.
 
 ### 2026-12-17, evening (work PC via Claude)
 - **Python 2 line replaced, Python 3 migration added to the résumé** (Ramiro asked). Home Experience
