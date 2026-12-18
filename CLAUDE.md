@@ -141,6 +141,25 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
 
 ## Changelog (newest first)
 
+### 2026-12-18, later (work PC via Claude)
+- **Employee Onboarding Document Suite card refreshed for the new documents** (Ramiro sent the new
+  PDFs + `Show-WCMWelcome.ps1`). Gallery now 8 views, old ones kept and updated:
+  `onboarding-laptop` (full 3-page laptop pack, replaced), new `onboarding-laptop-sharefile`
+  (Sage on page 1, ShareFile page), `onboarding-desktop` (replaced: Sage moved to page 1, quick app
+  reference), new `onboarding-spanish` (Configuración de su Computadora), `onboarding-welcome`
+  (replaced: laptop window with three phone lines + portal link, new tips) and new
+  `onboarding-welcome-desktop`; `onboarding-prep` and `onboarding-checklist` unchanged (Ramiro: those
+  two are current). Replaced/new files carry `?v=20261218`. Laptop "Template1" (2-page subset) and
+  desktop "Template2" (Foxit Reader instead of Editor) are mentioned in the text, not shown.
+- Censored before saving (blurred, same style as before): letterhead address + phone block, footer
+  website + phone, help-desk email and portal link, default passwords, email fields, Sage password
+  and user code, VPN guide names, ShareFile subdomain/email. The welcome window is a recreation of the
+  script's XAML (same sizes/colours, Inter for Segoe UI) with demo machine details and the contact
+  lines blurred - WPF can't run on the render box (the earlier welcome shot was made the same way).
+- Card text: versions (laptop pack, ShareFile, desktop Reader/Editor, Spanish), what each page covers,
+  and how the welcome screen works (Run key, PS 7 / 5.1, laptop vs desktop detection, per-user
+  dismissal, PDQ). Chips: + `PowerShell / WPF`, `PDQ Deploy`.
+
 ### 2026-12-18 (work PC via Claude)
 - **Older gallery views restored, re-rendered from the current apps** (Ramiro: the 2026-12-17
   update dropped them; he wants every part of each app shown, not just the new features). Galleries
