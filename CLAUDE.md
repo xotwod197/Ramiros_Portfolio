@@ -141,6 +141,19 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
 
 ## Changelog (newest first)
 
+### 2026-12-18, Pocket card (work PC via Claude)
+- **Pocket card now has a 9-view gallery** (it had one image). `images/pocket.jpg` replaced in place with
+  the same three-phone layout (home, calendar, activity) rendered from the updated app, and it stays first;
+  new views: `pocket-summary` (month summary), `pocket-paychecks` (paycheck planner + pay-stub tax helper),
+  `pocket-plan` (budgets, goals, debt payoff), `pocket-insights` (insights + bills), `pocket-custom`
+  (holidays, any-emoji picker, add sheet), `pocket-dark`, `pocket-computer-calendar`,
+  `pocket-computer-summary` (macOS layout). All carry `?v=20261218`.
+- Sample data only: generic job names ("Day job", "Weekend job") and example pay. **Never show Ramiro's
+  real pay, rate or employer in Pocket screenshots** (the Pocket repo is public too).
+- Card text updated for the Dec 2026 Pocket release (month summary, payday logic, pay-stub helper,
+  yearly holidays, any emoji, Playwright tests + layout audit); chips + `Playwright tests`.
+  Résumé section/PDF not changed (résumé comes from Ramiro's Word file).
+
 ### 2026-12-18, later (work PC via Claude)
 - **Employee Onboarding Document Suite card refreshed for the new documents** (Ramiro sent the new
   PDFs + `Show-WCMWelcome.ps1`). Gallery now 8 views, old ones kept and updated:
