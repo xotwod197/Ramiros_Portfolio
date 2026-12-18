@@ -102,12 +102,13 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
 - **Naming in public:** the task tracker is **"My Task App"** / "Task App" (never "Flux"); the
   notes app is **"MyNotes"** / "my notes app" (never "WCM Notes"); the help-desk tool is
   **"ProTight (ProSuite)"** (not ConnectWise ProSuite); the documentation library app is
-  **"Docs Library"** / "my docs library" (never "WCM Docs" — image files are `docs-library-*`).
+  **"Docs Library"** / "my docs library" (never "WCM Docs" — image files are `docs-library-*`). The customer-specific RF script in the
+  Python 3 migration is always "the RF-spec compile script" — never the customer name or its part numbers.
 - **Certs:** A+ shown as earned **2026**, no month. Network+ and CCNA shown as in progress.
 - **About:** stat card is **200+ computers / 100+ users**. Do **not** feature the 100+
   Windows 10→11 upgrades there.
-- **Projects page = exactly these 11 cards** (don't add others unless Ramiro names them):
-  WCM Toolbox · Docs Library · WCM IP Scanner · Silent Deployments (SOLIDWORKS, Windows 11, WorldShip,
+- **Projects page = exactly these 12 cards** (don't add others unless Ramiro names them):
+  WCM Toolbox · Docs Library · Python 3 Migration (lab data compile scripts) · WCM IP Scanner · Silent Deployments (SOLIDWORKS, Windows 11, WorldShip,
   Printers) · Lab Instrument Automation & Support · Employee Onboarding Document Suite ·
   Shift Dashboard · My Task App · MyNotes · Pocket (phone-first money tracker) ·
   Home Lab.
@@ -132,11 +133,26 @@ branch `main`, root folder. **Live:** https://xotwod197.github.io/Ramiros_Portfo
   scale 0.83, margins 0.45in top/bottom and 0.55in sides, pages 1–2).
 - When tailoring for a job, build a preview copy outside the repo first; only change the live
   site once Ramiro approves.
-- Home page shows only a short featured teaser (WCM Toolbox & IP Scanner, Docs Library, My Task App,
-  MyNotes);
+- Home page shows only a short featured teaser (WCM Toolbox & IP Scanner, Docs Library, Python 3
+  Migration, My Task App, MyNotes);
   the full list lives on `projects.html`.
 
 ## Changelog (newest first)
+
+### 2026-12-17, later (work PC via Claude)
+- **New card: Python 3 Migration — Lab Data Compile Scripts** (At WCMagnetics, after Docs Library):
+  8 network-analyzer compile scripts moved from Python 2.7 to Python 3 with no add-on packages
+  (built-in modules only, .xlsx and charts written directly), PowerShell test harness (1,601 cells,
+  6 of 7 identical, 1 difference from a re-measured unit), PDQ Deploy packages (silent all-users
+  Python 3.15.3 + verify, Python 2 removal with PATH and .py association repair), same-day rollout,
+  documentation + reusable doc kit. Filter counts now 12 / 8 / 4; card rule updated to 12 cards.
+- Gallery (no screenshots were supplied, so these are renders of the project's own documentation
+  and HTML test report, 1600×1000 WebP): `python3-migration-docs`, `-test-report`, `-results`,
+  `-no-packages`, `-pdq`. Pixelated before saving: share/local paths, the test PC name, an
+  engineer's name, the customer name and its part numbers, and all WCM part numbers; footers with
+  contact details are not in frame. Approved by Ramiro before adding.
+- Home teaser: added a Python 3 Migration line; "eleven projects" → "twelve", "11" → "12".
+- Résumé section and PDF untouched (Ramiro will update his Word résumé himself if wanted).
 
 ### 2026-12-17 (work PC via Claude)
 - **New card: Docs Library** (At WCMagnetics, second after WCM Toolbox) — Ramiro's local IT

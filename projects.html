@@ -83,8 +83,8 @@
       <h1>Projects</h1>
       <p>Everything I've built that's worth showing — tools that run on the production floor and the IT desk at West Coast Magnetics, and the apps I build for myself after hours. Work projects are described at the level of a résumé; nothing internal is identified.</p>
       <div class="filter" role="group" aria-label="Filter projects">
-        <button type="button" data-filter="all" aria-pressed="true">All<span class="cnt">11</span></button>
-        <button type="button" data-filter="work" aria-pressed="false">At WCMagnetics<span class="cnt">7</span></button>
+        <button type="button" data-filter="all" aria-pressed="true">All<span class="cnt">12</span></button>
+        <button type="button" data-filter="work" aria-pressed="false">At WCMagnetics<span class="cnt">8</span></button>
         <button type="button" data-filter="personal" aria-pressed="false">Personal builds<span class="cnt">4</span></button>
       </div>
     </header>
@@ -128,6 +128,27 @@
           <p>It reads the docs folder live: each subfolder is a category, and the HTML, PDF and Word copies of a document show up as one card. New or changed files appear within seconds, with a notification. Full-text search covers the HTML and Word docs with highlighted snippets, alongside a category filter, sorting, pinned and recently opened docs, and a built-in viewer that switches between the page and the PDF, prints, opens the Word copy or shows the file in File Explorer. The look is Apple-style: Liquid Glass bars, apple.com-style headings and a “The latest” shelf, real spring animations (SwiftUI-style presets turned into CSS easing), a card-to-viewer zoom, and light and dark mode.</p>
           <p>Behind it, I standardized all of my IT documentation into one Apple-style format and converted 57 older docs from PDF, HTML and Word, removing duplicates along the way. Every doc now comes out as HTML, PDF and a help-desk Word version, built from one content file with a Python build script.</p>
           <div class="chips"><span class="chip hi">PowerShell</span><span class="chip">local web UI</span><span class="chip">PWA</span><span class="chip">Python</span><span class="chip">documentation</span></div>
+        </div>
+      </article>
+      <article class="card" data-group="work">
+        <figure class="card-shot card-gallery">
+          <img src="images/python3-migration-docs.webp?v=20261217" alt="Project documentation in the Apple-style format: company logo, the title Python 2 to Python 3: Compile Data Scripts, completed, author, Python version and status chips, and a 16-section contents list" loading="lazy" onerror="this.closest('.card-shot').remove()">
+          <figcaption>Project documentation</figcaption>
+          <div class="gallery-thumbs" role="group" aria-label="Python 3 migration views">
+            <button type="button" aria-pressed="true" data-label="Project documentation" data-alt="Project documentation in the Apple-style format: company logo, the title Python 2 to Python 3: Compile Data Scripts, completed, author, Python version and status chips, and a 16-section contents list"><img src="images/python3-migration-docs.webp?v=20261217" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-label="Test report for the engineers" data-alt="Test results report: a headline saying the new compile scripts give the same results, a summary card, and tiles for 7 parts tested, 1,601 cells compared, 1,589 identical and 12 different"><img src="images/python3-migration-test-report.webp?v=20261217" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-label="Results by part" data-alt="Results by part table with the batch, serials by values, cells compared, cells different, largest relative difference and a PASS or EXPLAINED result for each script; part numbers are hidden"><img src="images/python3-migration-results.webp?v=20261217" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-label="Replacing the packages" data-alt="How each add-on package was replaced with built-in Python: CSV exports read with the csv module, tables joined in plain Python, the .xlsx and its chart XML written with zipfile, and the same number precision"><img src="images/python3-migration-no-packages.webp?v=20261217" alt="" loading="lazy"></button>
+            <button type="button" aria-pressed="false" data-label="PDQ Deploy package" data-alt="PDQ Deploy package for Python 3.15.3: which installer was used and why, the install step with its silent all-users parameters and success codes, and what each parameter does"><img src="images/python3-migration-pdq.webp?v=20261217" alt="" loading="lazy"></button>
+          </div>
+        </figure>
+        <div class="card-body">
+          <div class="card-kicker"><span>at WCMagnetics</span><span>shipped</span></div>
+          <h3>Python 3 Migration — Lab Data Compile Scripts</h3>
+          <p>Moved 8 lab data-compile scripts from end-of-life Python 2.7 to Python 3 with zero add-on packages, validated them cell by cell against real test data, and rolled them out with PDQ Deploy, removing Python 2 from the lab fleet in one day.</p>
+          <p>The engineering team's compile scripts turn network-analyzer exports (.csv and .S2P files) into one Excel workbook per test batch — eight of them, including the RF-spec compile script with charts. They were written for Python 2.7, end-of-life since 2020, and every lab PC needed old pandas, numpy, matplotlib, openpyxl and xlsxwriter packages installed offline by hand, because the lab PCs have no internet access. I took inventory of every script and compared them with the real output files to find the versions actually in use, ported them all to Python 3, then rewrote them to use only Python's built-in modules. They now read the CSV and S2P files and write the workbooks, formatted headers and four scatter charts included, with nothing extra to install on any PC. Engineers still double-click the script and get the same spreadsheet, now with clear error messages and a pause so the window doesn't vanish.</p>
+          <p>A PowerShell test harness ran each new script on copies of real batch data and compared the output with the existing spreadsheets cell by cell, writing a log and a side-by-side results folder for the engineers: 1,601 cells compared, 6 of 7 scripts identical, and the one difference traced to a unit that was re-measured after its old spreadsheet was made. The RF-spec compile script matched real data to the 16th digit. For the rollout I built PDQ Deploy packages — a silent all-users Python 3.15.3 install with a PowerShell verification step, and a PowerShell script that uninstalls Python 2, cleans the system PATH and repairs the .py file association — then installed Python 3, swapped in the new scripts (originals archived) and removed Python 2 the same day. I also wrote the full project documentation (HTML, PDF and a help-desk Word version) and a reusable documentation kit, a template plus a build script, that I now use for all my IT documentation.</p>
+          <div class="chips"><span class="chip hi">Python 3</span><span class="chip">PowerShell</span><span class="chip">PDQ Deploy</span><span class="chip">Excel (OOXML)</span><span class="chip">automated testing</span><span class="chip">software deployment</span><span class="chip">technical documentation</span></div>
         </div>
       </article>
       <article class="card" data-group="work">
